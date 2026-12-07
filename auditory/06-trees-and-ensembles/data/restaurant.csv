@@ -1,0 +1,13 @@
+example,alternate,bar,fri_sat,hungry,patrons,price,raining,reservation,type,wait_estimate,wait
+X1,yes,no,no,yes,Some,$$$,no,yes,French,0-10,yes
+X2,yes,no,no,yes,Full,$,no,no,Thai,30-60,no
+X3,no,yes,no,no,Some,$,no,no,Burger,0-10,yes
+X4,yes,no,yes,yes,Full,$,no,no,Thai,10-30,yes
+X5,yes,no,yes,no,Full,$$$,no,yes,French,>60,no
+X6,no,yes,no,yes,Some,$$,yes,yes,Italian,0-10,yes
+X7,no,yes,no,no,None,$,yes,no,Burger,0-10,no
+X8,no,no,no,yes,Some,$$,yes,yes,Thai,0-10,yes
+X9,no,yes,yes,no,Full,$,yes,no,Burger,>60,no
+X10,yes,yes,yes,yes,Full,$$$,no,yes,Italian,10-30,no
+X11,no,no,no,no,None,$,no,no,Thai,0-10,no
+X12,yes,yes,yes,yes,Full,$,no,no,Burger,30-60,yes

@@ -1,0 +1,10 @@
+file: adult.csv.gz
+origin: >
+  Becker, B. and Kohavi, R. (1996). Adult [Dataset]. UCI Machine Learning Repository.
+  https://doi.org/10.24432/C5XW20. The file joins adult.data and adult.test from the
+  archive, drops the period that ends each label of adult.test, adds a header row, and is
+  compressed with gzip. It holds 48,842 people from the 1994 United States census, and
+  income records whether a person earns more than 50,000 dollars a year. A question mark
+  marks a missing value.
+license: Creative Commons Attribution 4.0 International (CC BY 4.0).
+retrieved: 2026-10-27

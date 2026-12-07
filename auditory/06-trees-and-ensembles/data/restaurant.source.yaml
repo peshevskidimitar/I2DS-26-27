@@ -1,0 +1,8 @@
+file: restaurant.csv
+origin: >
+  The twelve examples of the restaurant problem in S. Russell and P. Norvig, Artificial
+  Intelligence: A Modern Approach, 4th edition, Pearson, 2020, Chapter 19, typed from the
+  table that lecture DS-B05 reproduces. Each row is one occasion on which a diner decided
+  whether to wait for a table.
+license: The values are facts of a published teaching example and carry no copyright.
+retrieved: 2026-10-27
