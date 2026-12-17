@@ -1,0 +1,18 @@
+manifest: flowers.csv
+origin: TensorFlow Flowers, a collection of Flickr photographs in five source classes.
+source_url: https://storage.googleapis.com/download.tensorflow.org/example_images/flower_photos.tgz
+license: Creative Commons Attribution 2.0 Generic (CC BY 2.0).
+license_url: https://creativecommons.org/licenses/by/2.0/
+attribution: flowers-LICENSE.txt lists the photographers and source URLs for every
+  original photograph.
+retrieved: '2026-10-25'
+archive_sha256: 4c54ace7911aaffe13a365c34f650e71dd5bf1be0a58b464e5a7183e3e595d9c
+manifest_sha256: 1d8b3a968c7600f00071d67419b24397f77ff7ea25f73b34af7d27d6bf443b26
+selection: Seed 2026 selects one representative per nonconflicting photograph group
+  and 300 images per class. Each class contributes 200 training images, 50 validation
+  images, and 50 test images.
+grouping: Source photograph identifiers, identical decoded RGB pixels, and conservative
+  perceptual similarity determine groups before selection. flowers-audit.json records
+  the screen and its counts.
+preparation: The preparation script copies original JPEG bytes without resizing or
+  recompressing them. Images are stored under images beside this manifest.

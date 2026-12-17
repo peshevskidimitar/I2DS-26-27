@@ -1,0 +1,14 @@
+file: household-hourly.csv
+origin: Hebrail, G., and Berard, A. (2006). Individual Household Electric Power Consumption.
+  UCI Machine Learning Repository.
+doi: https://doi.org/10.24432/C58K54
+source_url: https://archive.ics.uci.edu/static/public/235/individual+household+electric+power+consumption.zip
+license: Creative Commons Attribution 4.0 International (CC BY 4.0).
+license_url: https://creativecommons.org/licenses/by/4.0/
+retrieved: '2026-10-25'
+archive_sha256: 9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff
+csv_sha256: 313686d992c2a3b997839ea5f434a77a9288c55bf4d147d9100a2cbfc5388bf3
+transformation: Hourly mean of minute-averaged active power in kW, using left-closed
+  intervals. A mean is retained only when all 60 minute measurements are present.
+  Missing measurements remain missing. Source clock labels are retained without assigning
+  a timezone.

@@ -1,0 +1,3 @@
+# The notebook downloads the photographs and the pretrained weights on its first run.
+/data/images/
+/data/models/

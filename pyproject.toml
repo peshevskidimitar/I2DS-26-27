@@ -6,21 +6,51 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
     "beautifulsoup4",
     "catboost",
+    "faiss-cpu",
     "imbalanced-learn",
     "ipykernel",
     "jupyter",
     "lightgbm",
+    "llama-cpp-python",
     "lxml",
     "matplotlib",
+    "mcp",
     "pandas",
+    "pillow>=12,<13",
     "playwright",
     "requests",
+    "safetensors>=0.7,<1",
     "scikit-learn",
     "scipy",
     "seaborn",
+    "sentence-transformers",
     "statsmodels",
+    "timm>=1.0.30,<2",
+    "torch>=2.8,<3",
+    "torchvision>=0.23,<1",
+    "transformers",
     "xgboost",
 ]
 
 [tool.uv]
 package = false
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cpu", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+torchvision = [
+    { index = "pytorch-cpu", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+llama-cpp-python = [{ index = "llama-cpp-python-cpu", marker = "sys_platform != 'darwin'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+# The macOS installation builds from the PyPI source and requires the Xcode command line tools.
+[[tool.uv.index]]
+name = "llama-cpp-python-cpu"
+url = "https://abetlen.github.io/llama-cpp-python/whl/cpu"
+explicit = true

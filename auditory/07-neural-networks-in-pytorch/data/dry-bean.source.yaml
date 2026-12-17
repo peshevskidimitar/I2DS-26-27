@@ -1,0 +1,13 @@
+file: dry-bean.csv
+origin: Dry Bean (2020), UCI Machine Learning Repository, https://doi.org/10.24432/C50S4B.
+  The table is converted from DryBeanDataset/Dry_Bean_Dataset.arff without changing
+  the values, column names, row order, or duplicate rows. The source spellings AspectRation
+  and roundness are preserved.
+license: Creative Commons Attribution 4.0 International (CC BY 4.0).
+retrieved: '2026-10-24'
+source_url: https://archive.ics.uci.edu/static/public/602/dry%2Bbean%2Bdataset.zip
+archive_sha256: 0a64eff5be87f48c3dbbfc0a12a56c5d5b5167ef8e61cd45d69b3e7c7130c06f
+csv_sha256: 41457e55bb07426ecf613c95b9429660e2c4c43ecf4673d8b5c7a69ac88055ef
+citation: Koklu, M., and Ozkan, I. A. (2020). Multiclass classification of dry beans
+  using computer vision and machine learning techniques. Computers and Electronics
+  in Agriculture, 174, 105507. https://doi.org/10.1016/j.compag.2020.105507.

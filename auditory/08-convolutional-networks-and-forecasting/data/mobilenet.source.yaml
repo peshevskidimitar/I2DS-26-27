@@ -1,0 +1,17 @@
+file: models/mobilenetv3-small.safetensors
+origin: Ross Wightman, timm/mobilenetv3_small_100.lamb_in1k, published by PyTorch
+  Image Models on Hugging Face.
+model_id: timm/mobilenetv3_small_100.lamb_in1k
+architecture: mobilenetv3_small_100
+revision: 1824797e7887cbec1990e4adbd6675960a36c589
+source_url: https://huggingface.co/timm/mobilenetv3_small_100.lamb_in1k/resolve/1824797e7887cbec1990e4adbd6675960a36c589/model.safetensors
+license: Apache License 2.0.
+license_file: mobilenet-LICENSE.txt
+license_evidence: mobilenet-model-card.md declares apache-2.0 in its model metadata.
+model_card_url: https://huggingface.co/timm/mobilenetv3_small_100.lamb_in1k/blob/1824797e7887cbec1990e4adbd6675960a36c589/README.md
+training_data: ImageNet-1k, as stated by the model publisher.
+retrieved: '2026-10-25'
+sha256: 46d2c063b18125884c48937afa4c49e18128869e52e8db96df48bf0a4d7ff697
+config_sha256: 07194b4b5f5140b0d1d1b80c49b6568b726c6e2f88858340cb7618061816b6e8
+model_card_sha256: 3950face80991c4f91fb1ead491d787639e08a737f948fd630dd938ae8f78c18
+license_sha256: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30

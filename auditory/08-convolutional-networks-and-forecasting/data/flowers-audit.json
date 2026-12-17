@@ -1,0 +1,105 @@
+{
+  "seed": 2026,
+  "raw_images": 3670,
+  "classes": [
+    "daisy",
+    "dandelion",
+    "roses",
+    "sunflowers",
+    "tulips"
+  ],
+  "raw_class_counts": {
+    "daisy": 633,
+    "dandelion": 898,
+    "roses": 641,
+    "sunflowers": 699,
+    "tulips": 799
+  },
+  "exact_pixel_duplicate_matches": 3,
+  "same_source_photo_matches": 1,
+  "perceptual_pair_count": 17,
+  "perceptual_pairs": [
+    [
+      "daisy/10993710036_2033222c91.jpg",
+      "daisy/10993818044_4c19b86c82.jpg"
+    ],
+    [
+      "daisy/10466290366_cc72e33532.jpg",
+      "daisy/10994032453_ac7f8d9e2e.jpg"
+    ],
+    [
+      "daisy/19177263840_6a316ea639.jpg",
+      "daisy/19178753159_a471bf4b6b.jpg"
+    ],
+    [
+      "dandelion/17161833794_e1d92259d2_m.jpg",
+      "dandelion/18304194360_2a4a0be631_m.jpg"
+    ],
+    [
+      "dandelion/284497199_93a01f48f6.jpg",
+      "dandelion/284497233_c19801752c.jpg"
+    ],
+    [
+      "dandelion/4278757393_bca8415ed4_n.jpg",
+      "dandelion/4654848357_9549351e0b_n.jpg"
+    ],
+    [
+      "dandelion/506659320_6fac46551e.jpg",
+      "dandelion/506660896_c903cca1f0.jpg"
+    ],
+    [
+      "roses/12406418663_af20dc225f_n.jpg",
+      "roses/12407768513_3440238148_n.jpg"
+    ],
+    [
+      "roses/13279526615_a3b0059bec.jpg",
+      "roses/13342823005_16d3df58df_n.jpg"
+    ],
+    [
+      "roses/1775233884_12ff5a124f.jpg",
+      "roses/2093263381_afd51358a3.jpg"
+    ],
+    [
+      "sunflowers/14889392928_9742aed45b_m.jpg",
+      "sunflowers/15066430311_fb57fa92b0_m.jpg"
+    ],
+    [
+      "sunflowers/15069459615_7e0fd61914_n.jpg",
+      "sunflowers/15072973261_73e2912ef2_n.jpg"
+    ],
+    [
+      "sunflowers/2588234269_c4bfd0d8b9_n.jpg",
+      "sunflowers/2588453601_66f2a03cca_n.jpg"
+    ],
+    [
+      "tulips/12916135413_dafcf3089e_n.jpg",
+      "tulips/12916441224_2ed63596f8_n.jpg"
+    ],
+    [
+      "roses/15922772266_1167a06620.jpg",
+      "tulips/15922772266_1167a06620.jpg"
+    ],
+    [
+      "tulips/2333321040_3960b9d67e_n.jpg",
+      "tulips/2344751399_71620039f2_n.jpg"
+    ],
+    [
+      "tulips/5635347336_bc1400e939_n.jpg",
+      "tulips/5700394524_dc6f8fa9cd_n.jpg"
+    ]
+  ],
+  "cross_label_group_count": 1,
+  "cross_label_images_excluded": 2,
+  "unique_nonconflicting_groups": 3652,
+  "split_counts": {
+    "train": 1000,
+    "validation": 250,
+    "test": 250
+  },
+  "attribution_present_for_all_images": true,
+  "source_photo_and_detected_duplicate_groups_disjoint": true,
+  "near_duplicate_rule": "A 64-bit DCT perceptual hash distance of at most 4 and difference-hash distance of at most 6 form one group. This conservative screen does not prove independence of distinct photographs.",
+  "dataset_license": "CC BY 2.0, as stated in the archive LICENSE.txt.",
+  "dataset_url": "https://storage.googleapis.com/download.tensorflow.org/example_images/flower_photos.tgz",
+  "dataset_sha256": "4c54ace7911aaffe13a365c34f650e71dd5bf1be0a58b464e5a7183e3e595d9c"
+}
