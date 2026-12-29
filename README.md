@@ -99,9 +99,7 @@ its deck, and the data both of them use.
 | 5. Classification, Evaluation and Pipelines | [notebook.ipynb](auditory/05-classification-evaluation-and-pipelines/notebook.ipynb) | [slides.pdf](auditory/05-classification-evaluation-and-pipelines/slides.pdf) |
 | 6. Trees and Ensembles | [notebook.ipynb](auditory/06-trees-and-ensembles/notebook.ipynb) | [slides.pdf](auditory/06-trees-and-ensembles/slides.pdf) |
 | 7. Neural Networks in PyTorch | [notebook.ipynb](auditory/07-neural-networks-in-pytorch/notebook.ipynb) | [slides.pdf](auditory/07-neural-networks-in-pytorch/slides.pdf) |
-| 8. Convolutional Networks and Forecasting | [notebook.ipynb](auditory/08-convolutional-networks-and-forecasting/notebook.ipynb) | [slides.pdf](auditory/08-convolutional-networks-and-forecasting/slides.pdf) |
-
-Exercise 9 is merged with Exercise 8, so there is no separate Exercise 9.
+| 8. Convolutional Networks | [notebook.ipynb](auditory/08-convolutional-networks/notebook.ipynb) | [slides.pdf](auditory/08-convolutional-networks/slides.pdf) |
 
 ## Updating
 
