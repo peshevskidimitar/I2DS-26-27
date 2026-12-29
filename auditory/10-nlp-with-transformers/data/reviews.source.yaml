@@ -1,0 +1,10 @@
+file: reviews.csv
+origin: >
+  Kotzias, D. (2015). Sentiment Labelled Sentences [Dataset]. UCI Machine Learning Repository.
+  https://doi.org/10.24432/C57604. The file joins amazon_cells_labelled.txt, imdb_labelled.txt,
+  and yelp_labelled.txt from the archive, with a header row, the score written as positive or
+  negative in a sentiment column, and a source column that names the website. It holds 3,000
+  sentences from reviews of products, films, and restaurants, 500 positive and 500 negative
+  from each website.
+license: Creative Commons Attribution 4.0 International (CC BY 4.0).
+retrieved: 2026-11-10

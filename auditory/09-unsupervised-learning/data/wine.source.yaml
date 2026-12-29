@@ -1,0 +1,9 @@
+file: wine.csv
+origin: >
+  Aeberhard, S., and Forina, M. (1992). Wine [Dataset]. UCI Machine Learning Repository.
+  https://doi.org/10.24432/C5PC7J. The file is the copy that scikit-learn ships as load_wine,
+  with the column od280/od315_of_diluted_wines renamed to od280_od315 and a cultivar column
+  that numbers the three cultivars from 1 to 3. It holds 178 wines from one region of Italy,
+  described by 13 results of a chemical analysis.
+license: Creative Commons Attribution 4.0 International (CC BY 4.0).
+retrieved: 2026-11-09

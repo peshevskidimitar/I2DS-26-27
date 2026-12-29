@@ -75,6 +75,17 @@ otherwise run offline.
    described below. Every cell prints what it confirmed, and the machine is
    ready when all of them pass.
 
+7. Download the four pretrained models that Exercise 10 loads. The exercise
+   reads them from the Hugging Face cache of the machine and does not download
+   them itself. No account is needed.
+
+   ```sh
+   uv run hf download distilbert/distilbert-base-uncased --include "*.json" --include "*.txt" --include "*.safetensors"
+   uv run hf download distilbert/distilgpt2 --include "*.json" --include "*.txt" --include "*.safetensors"
+   uv run hf download google-t5/t5-small --include "*.json" --include "*.model" --include "*.safetensors"
+   uv run hf download sentence-transformers/all-MiniLM-L6-v2 --include "*.json" --include "*.txt" --include "*.safetensors"
+   ```
+
 ## Opening the Notebooks
 
 An exercise notebook reads its data from the `data` directory beside it, so open
@@ -100,6 +111,8 @@ its deck, and the data both of them use.
 | 6. Trees and Ensembles | [notebook.ipynb](auditory/06-trees-and-ensembles/notebook.ipynb) | [slides.pdf](auditory/06-trees-and-ensembles/slides.pdf) |
 | 7. Neural Networks in PyTorch | [notebook.ipynb](auditory/07-neural-networks-in-pytorch/notebook.ipynb) | [slides.pdf](auditory/07-neural-networks-in-pytorch/slides.pdf) |
 | 8. Convolutional Networks | [notebook.ipynb](auditory/08-convolutional-networks/notebook.ipynb) | [slides.pdf](auditory/08-convolutional-networks/slides.pdf) |
+| 9. Unsupervised Learning | [notebook.ipynb](auditory/09-unsupervised-learning/notebook.ipynb) | [slides.pdf](auditory/09-unsupervised-learning/slides.pdf) |
+| 10. NLP With Transformers | [notebook.ipynb](auditory/10-nlp-with-transformers/notebook.ipynb) | [slides.pdf](auditory/10-nlp-with-transformers/slides.pdf) |
 
 ## Updating
 
